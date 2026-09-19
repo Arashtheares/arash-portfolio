@@ -1,28 +1,73 @@
 // src/components/ProjectsSection.tsx
+import Link from "next/link";
+import Image from "next/image";
+import { Github, ExternalLink, ArrowRight } from "lucide-react";
 import { projects } from "@/data/projects";
-import { Github, ExternalLink } from "lucide-react";
+import { research } from "@/data/research";
 
 export default function ProjectsSection() {
   return (
-    <section id="projects" className="py-16 md:py-24 bg-slate-900/40">
+    <section id="projects" className="py-16 md:py-24 bg-neutral-900/40">
       <div className="max-w-5xl mx-auto px-4">
         <h2 className="text-3xl font-semibold tracking-tight">Projects</h2>
-        <p className="mt-2 text-slate-300 max-w-xl">
+        <p className="mt-2 text-emerald-100/75 max-w-xl">
           A selection of real-world applications I&apos;ve built or contributed
-          to, focusing on frontend engineering and user experience.
+          to, plus my own research, focusing on frontend engineering and user
+          experience.
         </p>
 
         <div className="mt-8 grid gap-6 md:grid-cols-2">
+          {research.map((item) => (
+            <Link
+              key={item.slug}
+              href={`/research/${item.slug}`}
+              className="group flex flex-col rounded-2xl border border-neutral-700 bg-neutral-900/60 p-5 hover:border-emerald-500/60 transition"
+            >
+              <Image
+                src={item.cover.src}
+                width={item.cover.width}
+                height={item.cover.height}
+                alt={item.cover.alt}
+                className="rounded-lg border border-neutral-700 w-full h-auto"
+              />
+              <p className="mt-4 text-xs uppercase tracking-[0.15em] text-emerald-400">
+                Research · {item.date}
+              </p>
+              <h3 className="mt-1 text-xl font-semibold text-emerald-50">
+                {item.title}
+              </h3>
+              <p className="mt-2 text-sm text-emerald-100/75">
+                {item.overview}
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {item.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="px-2 py-1 rounded-full bg-neutral-800 text-[11px] text-emerald-100/75"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <span className="mt-4 inline-flex items-center gap-1 text-sm text-emerald-400 group-hover:text-emerald-300">
+                Read the research{" "}
+                <ArrowRight
+                  size={16}
+                  className="transition group-hover:translate-x-0.5"
+                />
+              </span>
+            </Link>
+          ))}
           {projects.map((project) => (
             <article
               key={project.title}
-              className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 hover:border-emerald-500/60 transition"
+              className="rounded-2xl border border-neutral-700 bg-neutral-900/60 p-5 hover:border-emerald-500/60 transition"
             >
-              <h3 className="text-xl font-semibold text-slate-50">
+              <h3 className="text-xl font-semibold text-emerald-50">
                 {project.title}
               </h3>
 
-              <p className="mt-2 text-sm text-slate-300">
+              <p className="mt-2 text-sm text-emerald-100/75">
                 {project.description}
               </p>
 
@@ -30,7 +75,7 @@ export default function ProjectsSection() {
                 {project.tech.map((tech) => (
                   <span
                     key={tech}
-                    className="px-2 py-1 rounded-full bg-slate-800 text-[11px] text-slate-300"
+                    className="px-2 py-1 rounded-full bg-neutral-800 text-[11px] text-emerald-100/75"
                   >
                     {tech}
                   </span>

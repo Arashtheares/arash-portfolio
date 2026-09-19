@@ -15,7 +15,7 @@ export default function HeroSection() {
             <span className="text-emerald-400">Arash Heidarzadeh Naeini</span>.
           </h1>
 
-          <p className="mt-4 text-lg text-slate-300 max-w-xl">
+          <p className="mt-4 text-lg text-emerald-100/75 max-w-xl">
             I build modern, responsive applications using{" "}
             <span className="font-medium">React, Next.js, TypeScript</span> and
             clean, scalable UI/UX. My focus is turning complex systems— like
@@ -32,29 +32,29 @@ export default function HeroSection() {
             </a>
             <a
               href="mailto:arash.naeinihdz@gmail.com"
-              className="inline-flex items-center rounded-full border border-slate-700 px-5 py-2 text-sm font-medium text-slate-200 hover:bg-slate-900 transition"
+              className="inline-flex items-center rounded-full border border-neutral-700 px-5 py-2 text-sm font-medium text-emerald-100 hover:bg-neutral-900 transition"
             >
               Contact Me
             </a>
           </div>
 
-          <div className="mt-8 flex flex-wrap gap-3 text-xs text-slate-400">
-            <span className="px-3 py-1 rounded-full border border-slate-700">
+          <div className="mt-8 flex flex-wrap gap-3 text-xs text-neutral-400">
+            <span className="px-3 py-1 rounded-full border border-neutral-700">
               React
             </span>
-            <span className="px-3 py-1 rounded-full border border-slate-700">
+            <span className="px-3 py-1 rounded-full border border-neutral-700">
               Next.js
             </span>
-            <span className="px-3 py-1 rounded-full border border-slate-700">
+            <span className="px-3 py-1 rounded-full border border-neutral-700">
               TypeScript
             </span>
-            <span className="px-3 py-1 rounded-full border border-slate-700">
+            <span className="px-3 py-1 rounded-full border border-neutral-700">
               TailwindCSS
             </span>
-            <span className="px-3 py-1 rounded-full border border-slate-700">
+            <span className="px-3 py-1 rounded-full border border-neutral-700">
               UI/UX
             </span>
-            <span className="px-3 py-1 rounded-full border border-slate-700">
+            <span className="px-3 py-1 rounded-full border border-neutral-700">
               NDIS & Health Tech
             </span>
           </div>

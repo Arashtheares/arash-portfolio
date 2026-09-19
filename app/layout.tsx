@@ -15,10 +15,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="bg-slate-950 text-slate-50">
+      <body className="bg-neutral-950 text-emerald-50">
         <div className="min-h-screen flex flex-col">
           <main className="flex-1">{children}</main>
-          <footer className="border-t border-slate-800 py-4 text-center text-sm text-slate-400">
+          <footer className="border-t border-neutral-700 py-4 text-center text-sm text-neutral-400">
             © {new Date().getFullYear()} Arash Heidarzadeh Naeini
           </footer>
         </div>

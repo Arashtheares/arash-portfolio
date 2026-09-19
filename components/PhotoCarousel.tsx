@@ -22,7 +22,7 @@ export default function PhotoCarousel() {
 
   return (
     <div className="relative w-full max-w-xs mx-auto">
-      <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60">
+      <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-neutral-700 bg-neutral-900/60">
         {photos[index] && (
           <Image
             src={photos[index]}

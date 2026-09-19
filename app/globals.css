@@ -1,18 +1,10 @@
 /* Import Tailwind */
 @import "tailwindcss";
 
-/* Light theme defaults */
+/* Dark theme: near-black background, light green text */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-/* Dark mode theme */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #0a0a0a;
+  --foreground: #d1fae5;
 }
 
 /* Tailwind theme variables */

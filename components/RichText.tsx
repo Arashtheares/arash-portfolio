@@ -9,7 +9,7 @@ export default function RichText({ text }: { text: string }) {
       {parts.map((part, i) => {
         if (part.startsWith("**")) {
           return (
-            <strong key={i} className="font-semibold text-slate-100">
+            <strong key={i} className="font-semibold text-emerald-50">
               {part.slice(2, -2)}
             </strong>
           );

@@ -37,9 +37,9 @@ function FigureView({ figure }: { figure: Figure }) {
         width={figure.width}
         height={figure.height}
         alt={figure.alt}
-        className="rounded-xl border border-slate-800 w-full h-auto"
+        className="rounded-xl border border-neutral-700 w-full h-auto"
       />
-      <figcaption className="mt-2 text-xs text-slate-400">
+      <figcaption className="mt-2 text-xs text-neutral-400">
         {figure.caption}
       </figcaption>
     </figure>
@@ -50,13 +50,13 @@ function BlockView({ block }: { block: Block }) {
   switch (block.type) {
     case "p":
       return (
-        <p className="mt-4 text-slate-300 leading-relaxed">
+        <p className="mt-4 text-emerald-100/75 leading-relaxed">
           <RichText text={block.text} />
         </p>
       );
     case "list":
       return (
-        <ul className="mt-4 space-y-2 list-disc pl-5 text-slate-300 leading-relaxed marker:text-emerald-500">
+        <ul className="mt-4 space-y-2 list-disc pl-5 text-emerald-100/75 leading-relaxed marker:text-emerald-500">
           {block.items.map((item, i) => (
             <li key={i}>
               <RichText text={item} />
@@ -66,26 +66,26 @@ function BlockView({ block }: { block: Block }) {
       );
     case "h3":
       return (
-        <h4 className="mt-8 text-lg font-semibold text-slate-100">
+        <h4 className="mt-8 text-lg font-semibold text-emerald-50">
           {block.text}
         </h4>
       );
     case "callout":
       return (
-        <div className="mt-4 rounded-xl border-l-2 border-emerald-500/60 bg-slate-900/60 px-4 py-3">
+        <div className="mt-4 rounded-xl border-l-2 border-emerald-500/60 bg-neutral-900/60 px-4 py-3">
           <p className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
             {block.label}
           </p>
-          <p className="mt-1 text-slate-300 leading-relaxed">
+          <p className="mt-1 text-emerald-100/75 leading-relaxed">
             <RichText text={block.text} />
           </p>
         </div>
       );
     case "table":
       return (
-        <div className="mt-4 overflow-x-auto rounded-xl border border-slate-800">
+        <div className="mt-4 overflow-x-auto rounded-xl border border-neutral-700">
           <table className="w-full min-w-[40rem] text-sm text-left">
-            <thead className="bg-slate-900 text-slate-200">
+            <thead className="bg-neutral-900 text-emerald-100">
               <tr>
                 {block.headers.map((h) => (
                   <th key={h} className="px-4 py-3 font-semibold align-top">
@@ -94,14 +94,14 @@ function BlockView({ block }: { block: Block }) {
                 ))}
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-800 text-slate-300">
+            <tbody className="divide-y divide-neutral-700 text-emerald-100/75">
               {block.rows.map((row, i) => (
                 <tr key={i}>
                   {row.map((cell, j) => (
                     <td
                       key={j}
                       className={`px-4 py-3 align-top ${
-                        j === 0 ? "font-medium text-slate-100" : ""
+                        j === 0 ? "font-medium text-emerald-50" : ""
                       }`}
                     >
                       <RichText text={cell} />
@@ -138,7 +138,7 @@ export default async function ResearchPage({ params }: Props) {
         <div className="max-w-3xl mx-auto px-4">
           <Link
             href="/research"
-            className="inline-flex items-center gap-1 text-sm text-slate-400 hover:text-emerald-400 transition"
+            className="inline-flex items-center gap-1 text-sm text-neutral-400 hover:text-emerald-400 transition"
           >
             <ArrowLeft size={16} /> All research
           </Link>
@@ -150,15 +150,15 @@ export default async function ResearchPage({ params }: Props) {
             <h1 className="mt-2 text-3xl md:text-4xl font-semibold tracking-tight">
               {item.title}
             </h1>
-            <p className="mt-3 text-lg text-slate-300">{item.subtitle}</p>
-            <p className="mt-4 text-sm text-slate-400">
+            <p className="mt-3 text-lg text-emerald-100/75">{item.subtitle}</p>
+            <p className="mt-4 text-sm text-neutral-400">
               {item.author} · {item.date}
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
               {item.tags.map((tag) => (
                 <span
                   key={tag}
-                  className="px-2 py-1 rounded-full bg-slate-800 text-[11px] text-slate-300"
+                  className="px-2 py-1 rounded-full bg-neutral-800 text-[11px] text-emerald-100/75"
                 >
                   {tag}
                 </span>
@@ -168,10 +168,10 @@ export default async function ResearchPage({ params }: Props) {
 
           <nav
             aria-label="Contents"
-            className="mt-8 rounded-xl border border-slate-800 bg-slate-900/60 p-4 text-sm"
+            className="mt-8 rounded-xl border border-neutral-700 bg-neutral-900/60 p-4 text-sm"
           >
-            <p className="font-semibold text-slate-100">Contents</p>
-            <ol className="mt-2 grid gap-1 sm:grid-cols-2 text-slate-300">
+            <p className="font-semibold text-emerald-50">Contents</p>
+            <ol className="mt-2 grid gap-1 sm:grid-cols-2 text-emerald-100/75">
               {item.sections.map((s) => (
                 <li key={s.id}>
                   <a href={`#${s.id}`} className="hover:text-emerald-400">
@@ -201,7 +201,7 @@ export default async function ResearchPage({ params }: Props) {
               ))}
               {section.subsections?.map((sub) => (
                 <div key={sub.id} id={sub.id} className="mt-8 scroll-mt-6">
-                  <h3 className="text-xl font-semibold text-slate-100">
+                  <h3 className="text-xl font-semibold text-emerald-50">
                     {sub.title}
                   </h3>
                   {sub.blocks.map((b, i) => (
@@ -216,10 +216,10 @@ export default async function ResearchPage({ params }: Props) {
             <h2 className="text-2xl font-semibold tracking-tight">
               References
             </h2>
-            <ol className="mt-4 space-y-2 text-sm text-slate-300">
+            <ol className="mt-4 space-y-2 text-sm text-emerald-100/75">
               {item.references.map((ref) => (
                 <li key={ref.id} id={`ref-${ref.id}`} className="scroll-mt-6">
-                  <span className="text-slate-500">[{ref.id}]</span> {ref.text}{" "}
+                  <span className="text-neutral-500">[{ref.id}]</span> {ref.text}{" "}
                   <a
                     href={ref.url}
                     target="_blank"
@@ -233,7 +233,7 @@ export default async function ResearchPage({ params }: Props) {
             </ol>
           </section>
 
-          <div className="mt-12 border-t border-slate-800 pt-6">
+          <div className="mt-12 border-t border-neutral-700 pt-6">
             <Link
               href="/research"
               className="inline-flex items-center gap-1 text-sm text-emerald-400 hover:text-emerald-300"

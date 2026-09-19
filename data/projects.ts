@@ -10,13 +10,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Nurovision — NDIS SaaS Platform",
-    description:
-      "Multi-tenant rostering, payroll, and billing intelligence system built for NDIS providers. Includes SCHADS Award automation, NDIA rule handling, and upcoming Xero integration.",
-    tech: ["React", "Next.js", "TypeScript", "Node.js", "MySQL", "Xero API"],
-    website: "http://nurovision.com.au/",
-  },
-  {
     title: "TeamPlus Motorsport Telemetry System",
     description:
       "Real-time motorsport telemetry dashboards built on top of Django REST APIs—visualising live vehicle data for teams and drivers with responsive UI components.",

@@ -15,6 +15,9 @@ export default function SiteHeader() {
           <Link href="/research" className="hover:text-emerald-400">
             Research
           </Link>
+          <Link href="/#hobbies" className="hover:text-emerald-400">
+            Hobbies
+          </Link>
           <Link href="/#about" className="hover:text-emerald-400">
             About
           </Link>

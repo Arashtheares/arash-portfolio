@@ -14,6 +14,8 @@ export const projects: Project[] = [
     description:
       "A fast, SEO-optimised, mobile-first website built from scratch in 2026 for a Canberra personal training business, with a serverless enquiry backend and self-managed online bookings.",
     tech: [
+      "Client Relations",
+      "Problem Solving",
       "Astro",
       "JavaScript",
       "Node.js",

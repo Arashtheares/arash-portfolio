@@ -7,9 +7,8 @@ export default function ContactSection() {
           Let&apos;s Connect
         </h2>
         <p className="mt-3 text-emerald-100/75 max-w-xl mx-auto">
-          I&apos;m open to frontend roles, collaborations, and interesting
-          projects. If you&apos;d like to chat about working together, feel free
-          to reach out.
+          I&apos;m open to graduate and junior software engineering roles in
+          frontend, backend and full-stack development.
         </p>
         <div className="mt-6 flex flex-col sm:flex-row justify-center gap-3">
           <a
@@ -26,15 +25,14 @@ export default function ContactSection() {
           >
             GitHub
           </a>
-          {/* Add LinkedIn when ready */}
-          {/* <a
-              href="https://www.linkedin.com/in/...."
+          <a
+              href="https://www.linkedin.com/in/arash-heidarzadeh-naeini/"
               target="_blank"
               rel="noreferrer"
               className="inline-flex justify-center rounded-full border border-neutral-700 px-6 py-2 text-sm font-medium text-emerald-100 hover:bg-neutral-900 transition"
             >
               LinkedIn
-            </a> */}
+            </a>
         </div>
       </div>
     </section>

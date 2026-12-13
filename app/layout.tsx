@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Arash Heidarzadeh Naeini | Frontend Engineer",
+  title: "Arash Heidarzadeh Naeini | Software Engineer",
   description:
-    "Portfolio of Arash Heidarzadeh Naeini — Frontend Engineer specialising in React, Next.js, TypeScript, and UI/UX.",
+    "Canberra-based Software Engineering graduate working with React, TypeScript and Ruby on Rails. Explore client work, API projects and healthcare software research.",
 };
 
 export default function RootLayout({

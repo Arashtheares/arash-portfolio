@@ -7,7 +7,7 @@ export default function HeroSection() {
         {/* LEFT SIDE — TEXT */}
         <div>
           <p className="text-sm uppercase tracking-[0.2em] text-emerald-400">
-            Frontend Engineer
+            Software Engineer
           </p>
 
           <h1 className="mt-4 text-4xl md:text-5xl font-semibold tracking-tight">
@@ -16,11 +16,9 @@ export default function HeroSection() {
           </h1>
 
           <p className="mt-4 text-lg text-emerald-100/75 max-w-xl">
-            I build modern, responsive applications using{" "}
-            <span className="font-medium">React, Next.js, TypeScript</span> and
-            clean, scalable UI/UX. My focus is turning complex systems— like
-            NDIS rostering and healthcare platforms—into intuitive user
-            experiences.
+            I&apos;m a Canberra-based Software Engineering graduate. I build
+            responsive interfaces with React and TypeScript and work on APIs and
+            backend features in Ruby on Rails.
           </p>
 
           <div className="mt-6 flex flex-wrap gap-3">
@@ -52,7 +50,7 @@ export default function HeroSection() {
               TailwindCSS
             </span>
             <span className="px-3 py-1 rounded-full border border-neutral-700">
-              UI/UX
+              Ruby on Rails
             </span>
             <span className="px-3 py-1 rounded-full border border-neutral-700">
               NDIS & Health Tech
